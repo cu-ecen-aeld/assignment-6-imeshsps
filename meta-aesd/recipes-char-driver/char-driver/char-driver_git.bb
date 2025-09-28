@@ -11,7 +11,7 @@ SRC_URI = "git://github.com/cu-ecen-aeld/assignments-3-and-later-imeshsps;protoc
            file://aesdchar-init.sh"
 
 PV = "1.0+git${SRCPV}"
-SRCREV = "b5ec6344ad3c17ca7b5310f099af314423284e96"
+SRCREV = "5e5014b3ee19d874521db290b7dcc343c1c47d80"
 S = "${WORKDIR}/git"
 
 inherit module update-rc.d
